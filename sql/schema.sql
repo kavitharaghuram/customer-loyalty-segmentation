@@ -1,0 +1,31 @@
+create database customerdata;
+use customerdata;
+CREATE TABLE customers (
+    Customer_ID INT,
+    Age INT,
+    Gender INT,
+    Item_Purchased VARCHAR(100),
+    Category VARCHAR(50),
+    Purchase_Amount_USD DECIMAL(10,2),
+    Location VARCHAR(100),
+    Size VARCHAR(10),
+    Color VARCHAR(50),
+    Season VARCHAR(20),
+    Review_Rating DECIMAL(3,1),
+    Subscription_Status INT,
+    Shipping_Type VARCHAR(50),
+    Discount_Applied INT,
+    Promo_Code_Used INT,
+    Previous_Purchases INT,
+    Payment_Method VARCHAR(50),
+    Frequency_of_Purchases INT,
+    Freq_norm DECIMAL(10,4),
+    PrevPurchase_norm DECIMAL(10,4),
+    PurchaseAmt_norm DECIMAL(10,4),
+    Loyalty_Score DECIMAL(10,4),
+    Satisfaction_flag INT,
+    Promotional_Reliance VARCHAR(10),
+    Value_Score DECIMAL(10,4),
+    Engagement_Score_Raw DECIMAL(10,4),
+    Engagement_Score VARCHAR(10)
+);
